@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: |cff7fff7fM|cffffffffodern |cff7fff7fM|cffffffffap |cff7fff7fM|cffffffffarkers
+## Notes: Shows dungeon, raid, world boss, boat, zeppelin, tram & portal locations on the world map.
+## Author: Drakensangs
+## Version: 3.47
+## OptionalDeps: Atlas, AtlasLoot, AtlasQuest, WDM, Questie-335, Mapster, ElvUI
+## SavedVariablesPerCharacter: ModernMapMarkersDB
+
+MarkerData.lua
+ModernMapMarkers.lua
+ModernMapMarkers_UI.lua

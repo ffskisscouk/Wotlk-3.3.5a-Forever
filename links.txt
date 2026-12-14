@@ -1,0 +1,25 @@
+St0nys-AIO-WoW-EXE-Patcher
+
+An all-in-one (AIO) patcher for the Wow.exe of World of Warcraft 3.3.5a (build 12340). It applies bug fixes, performance optimizations, extended view distances, improved sound settings and a few quality-of-life features directly to the executable – in a single pass, without extra tools or DLL injectors.
+
+On start you choose the language (Deutsch / English) and then pick which patches to apply from a menu. Applied patches can be deselected or extended at any time later – all the way back to the original Wow.exe.
+
+https://github.com/Raz0r1337/St0nys-AIO-WoW-EXE-Patcher
+
+
+DXVK v3.2.1 (modded for WoW)
+
+A version of DXVK specifically adapted to the folder structure of World of Warcraft 1.12 and 3.3.5a.
+
+https://github.com/Raz0r1337/dxvk/releases
+
+
+Luxvelum
+
+Atmospheric Immersion for Project Reforged — WoW 3.3.5.
+
+Luxvelum is a fork of CoAVolFog: volumetric fog and modern water for the Ascension/CoA 3.3.5a (build 12340) Direct3D 9 client. It installs as Luxvelum.dll next to Wow.exe, its settings WTF\Luxvelum.ini and its data Data\Luxvelum\fogdata.bin, Data\Luxvelum\waterdata.bin and Data\Luxvelum\zones.ini, and writes Logs\Luxvelum.log (CoAVolFog.* before TEST Build-24-11, Luxveil.* in TEST Build-24-11 and 24-12, all next to Wow.exe in earlier packages); without a WTF\Luxvelum.ini it takes over an existing Luxvelum.ini next to Wow.exe, else Luxveil.ini or CoAVolFog.ini.
+
+It consists of a loader, a D3D9 device wrapper with a readable depth buffer, world-render hooks, a per-pixel ray-marching fog renderer and a water renderer. Fog layers come from the Classic client's own LightDataGlobalVolumeFog data wherever its lights cover the map; Outland, Northrend and the other maps Classic never had get lights converted from the 3.3.5 client's own light tables, and the remaining maps use layers derived from the 3.3.5 day/night lighting. Water is shaded like WoW Forever's PBR water, from its liquid presets, wave spectra and foam textures.
+
+https://github.com/Stormhand-dev/Luxvelum
