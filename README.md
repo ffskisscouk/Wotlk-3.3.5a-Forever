@@ -75,18 +75,6 @@ WoW.exe
 
 ---
 
-# About the Installer
-
-This installer was created as a self-extracting archive using WinRAR.
-
-If you prefer, you can inspect the contents of the installer before running it or manually extract the files using WinRAR or another compatible archive manager.
-
-Download WinRAR:
-
-https://www.win-rar.com/
-
----
-
 # About the Download Scripts
 
 The following files are plain text scripts:
